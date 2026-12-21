@@ -19,7 +19,7 @@ Análise exploratória e pré-processamento dos preços de venda de gasolina com
 
 A seção 3 do notebook baixa os arquivos de `dados/brutos/` deste repositório quando eles não estão na pasta local e confere o SHA-256 de cada um antes da leitura. Não é preciso conta nem credencial para acessar os dados.
 
-Para rodar localmente, clone o repositório e execute o notebook a partir da pasta raiz. Versões usadas no desenvolvimento: Python 3.13.5, pandas 2.2.3, numpy 2.1.3, matplotlib 3.10.0, seaborn 0.13.2 e scikit-learn 1.6.1. O Colab usa as versões do próprio ambiente, que o notebook registra na seção 3.
+Para rodar localmente, clone o repositório e execute o notebook a partir da pasta raiz. Versões usadas no desenvolvimento: Python 3.13.5, pandas 2.2.3, numpy 2.1.3, matplotlib 3.10.0 e seaborn 0.13.2. O Colab usa as versões do próprio ambiente, que o notebook registra na seção 3.
 
 ## Dados
 
